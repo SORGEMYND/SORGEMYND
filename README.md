@@ -1,16 +1,27 @@
-## Hi there 👋
+<div align="center">
+<img width="3347" height="1541" alt="1000007978" src="https://github.com/user-attachments/assets/6a12b518-dfed-449f-be40-4f5106a828db" />
+... memento mori.
+  
+[atabook](https://itgtoml.atabook.org/) · [carrd](https://itgtoml.carrd.co/)
 
-<!--
-**CARMIN3LONGING/CARMIN3LONGING** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br>
 
-Here are some ideas to get you started:
+Read carrd _before_ any form of interaction, ***extremely mandatory***
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br>
+
+<details> 
+<summary>information for pony town.</summary>
+
+<sub>
+  <br>
+  Sveinja . Ginevra
+  <br>
+  Strict no roleplaying;
+  <br>
+  C*H advocate/strongly encouraged;
+  <br>
+  DNC/Colour picking unless personally asked for inspo.
+</sub>
+</details>
+</div>
