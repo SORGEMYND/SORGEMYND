@@ -15,13 +15,11 @@ Read carrd _before_ any form of interaction, ***extremely mandatory***
 
 <sub>
   <br>
-  Sveinja . Ginevra
+  Sveinja . Svein : Referring to me by the name of my pony is encouraged too
   <br>
-  Strict no roleplaying;
+  Strict no roleplayingㅤㅤC*H advocate/strongly encouraged
   <br>
-  C*H advocate/strongly encouraged;
-  <br>
-  DNC/Colour picking unless personally asked for inspo.
+  DNC/Colour picking unless personally asked for inspoㅤㅤMCU based.
 </sub>
 </details>
 </div>
